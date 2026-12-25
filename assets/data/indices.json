@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T19:14:41Z",
+ "generated": "2026-12-25T19:00:11Z",
  "indices": {
   "bse500": {
    "asOf": "2026-12-24",
@@ -955,7 +955,7 @@
     ],
     [
      "2026-11-30",
-     37356.86
+     37073.8
     ],
     [
      "2026-12-24",
@@ -964,7 +964,7 @@
    ],
    "name": "BSE 500",
    "points": 232,
-   "today": -0.76,
+   "today": 0.0,
    "via": "Yahoo Finance",
    "y1": -0.99,
    "y10": 12.88,
@@ -995,7 +995,7 @@
    "m6": -2.0,
    "name": "NIFTY MIDCAP 150",
    "points": 416,
-   "today": -0.92,
+   "today": 0.0,
    "via": "Yahoo Finance",
    "y1": 0.47,
    "y10": null,
@@ -1037,7 +1037,7 @@
    "m6": 5.93,
    "name": "NIFTY 50",
    "points": 232,
-   "today": -0.96,
+   "today": 0.0,
    "via": "Yahoo Finance",
    "y1": -3.25,
    "y10": 11.94,
@@ -1081,7 +1081,7 @@
    "m6": 2.91,
    "name": "NIFTY 500",
    "points": 256,
-   "today": -0.9,
+   "today": 0.0,
    "via": "Yahoo Finance",
    "y1": -0.87,
    "y10": 12.98,
@@ -1123,7 +1123,7 @@
    "m6": -0.02,
    "name": "NIFTY NEXT 50",
    "points": 232,
-   "today": -0.88,
+   "today": 0.0,
    "via": "Yahoo Finance",
    "y1": 3.25,
    "y10": 12.84,
@@ -1168,7 +1168,7 @@
    "m6": 0.87,
    "name": "NIFTY SMALLCAP 250",
    "points": 262,
-   "today": -0.54,
+   "today": 0.0,
    "via": "Yahoo Finance",
    "y1": 7.13,
    "y10": 14.54,
